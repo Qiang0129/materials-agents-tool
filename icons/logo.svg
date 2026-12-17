@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <defs>
+    <linearGradient id="ls-bg" x1="16" y1="4" x2="112" y2="126" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="48%" stop-color="#4338ca"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <radialGradient id="ls-glow-top" cx="92" cy="22" r="76" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.46"/>
+      <stop offset="60%" stop-color="#818cf8" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#1e1b4b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ls-glow-bot" cx="34" cy="112" r="68" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#1e1b4b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ls-rim" x1="64" y1="2" x2="64" y2="126" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.42"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="ls-hex-fill" x1="62" y1="23" x2="62" y2="106" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="ls-wing" x1="62" y1="53" x2="62" y2="84" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="124" height="124" rx="30" fill="url(#ls-bg)"/>
+  <rect x="2" y="2" width="124" height="124" rx="30" fill="url(#ls-glow-top)"/>
+  <rect x="2" y="2" width="124" height="124" rx="30" fill="url(#ls-glow-bot)"/>
+  <rect x="3" y="3" width="122" height="122" rx="29" fill="none" stroke="url(#ls-rim)" stroke-width="1.6"/>
+  <polygon points="62,24 96,44 96,84 62,104 28,84 28,44" fill="url(#ls-hex-fill)"/>
+  <path d="M74.5 31.3 L62 24 L28 44 L28 84 L62 104 L96 84 L96 57.5" fill="none" stroke="#ffffff" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.96"/>
+  <path d="M42.5 73 L62 53.5 L81.5 73 L74.2 80.3 L62 68.1 L49.8 80.3 Z" fill="url(#ls-wing)"/>
+  <path d="M49.5 87 L62 74.5 L74.5 87" fill="none" stroke="#bfdbfe" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.90"/>
+  <path d="M90 20.5 C92.1 31.3 96.5 35.7 107.5 37.8 C96.5 39.9 92.1 44.3 90 55.1 C87.9 44.3 83.5 39.9 72.5 37.8 C83.5 35.7 87.9 31.3 90 20.5 Z" fill="#ffffff"/>
+  <path d="M62 37.5 C62.9 42 64.7 43.8 69.2 44.7 C64.7 45.6 62.9 47.4 62 51.9 C61.1 47.4 59.3 45.6 54.8 44.7 C59.3 43.8 61.1 42 62 37.5 Z" fill="#e0f2fe" opacity="0.96"/>
+</svg>

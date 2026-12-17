@@ -1,0 +1,55 @@
+{
+  "manifest_version": 3,
+  "name": "材料数据多 Agent 上传助手",
+  "version": "1.7.7",
+  "description": "面向材料异构数据平台的 LangChain + ReAct 多 Agent 上传助手：自动识别 ZIP/数据、匹配推荐数据集、原地联动上传页、精简多模型配置（含思考等级）与悬浮/分屏双模式。",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_title": "材料数据多 Agent 上传助手",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "permissions": [
+    "cookies",
+    "storage",
+    "clipboardWrite",
+    "offscreen"
+  ],
+  "host_permissions": [
+    "http://171.221.175.91:50003/*",
+    "https://*/*",
+    "http://127.0.0.1/*",
+    "http://localhost/*"
+  ],
+  "optional_host_permissions": [
+    "http://*/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://171.221.175.91:50003/database-code",
+        "http://171.221.175.91:50003/database-code/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": false,
+      "world": "ISOLATED"
+    }
+  ],
+  "options_page": "options.html"
+}

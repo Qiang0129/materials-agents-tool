@@ -1,0 +1,27 @@
+{
+  "name": "materials-agents-tool",
+  "version": "1.7.7",
+  "private": true,
+  "type": "module",
+  "description": "Chrome MV3 Multi-Agent Upload Assistant for Materials Big Data Platform (LangChain + LangGraph ReAct)",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "package": "node scripts/package-zip.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@langchain/core": "^1.5.2",
+    "@langchain/langgraph": "^1.7.7",
+    "@langchain/openai": "^1.8.6",
+    "zod": "^3.25.32"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.1.33",
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vitest": "^3.1.4"
+  }
+}

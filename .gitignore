@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Build & release outputs (download prebuilt ZIP from GitHub Releases)
+dist/
+release/
+
+# Internal planning notes & local test suite (kept local only)
+三阶段开发计划书.md
+tests/
+vitest.config.ts
+
+# Local environment & logs
+.env
+.env.*
+*.log
+npm-debug.log*
+
+# OS / Editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
